@@ -2,7 +2,7 @@
 
 ### Push numbers
 
-- Open `apps/playground/src/index.ts`
+- Open apps/playground/src/index.ts
 - Create an observable
 - Subscribe to the observable
 - Push the numbers 1, 2, 3, 4
@@ -17,10 +17,10 @@ import { Observable } from 'rxjs';
 
 // Create observable
 const helloWorld$ = new Observable(
-  function subscribe(subscriber) {
-    subscriber.next('Hello');
-    subscriber.next('World');
-    subscriber.complete();
+  function subscribe(observer) {
+    observer.next('Hello');
+    observer.next('World');
+    observer.complete();
   }
 );
 
