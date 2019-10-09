@@ -7,6 +7,7 @@
 - Subscribe to the observable
 - Push the numbers 1, 2, 3, 4
 - Then complete
+- Check the output
 - Try pushing a value after complete
 - Try throwing an error with the text 'something went wrong'
 
