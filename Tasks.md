@@ -2,14 +2,14 @@
 
 ### Push numbers
 
-- Open apps/playground/src/index.ts
-- Create an observable
-- Subscribe to the observable
+- Open `apps/playground/src/index.ts`
+- Create an `observable`
+- Subscribe to the `observable`
 - Push the numbers 1, 2, 3, 4
 - Then complete
 - Check the output
 - Try pushing a value after complete
-- Try throwing an error with the text 'something went wrong'
+- Try throwing an error with the text `something went wrong`
 
 #### Hints
 
@@ -46,7 +46,7 @@ setInterval(() => console.log('every second'), 1000);
 
 ### Unsubscribe
 
-- Clear the interval when unsubscribe is called
+- Clear the interval when `unsubscribe` is called
 - Don't forget to wait some seconds before you unsubscribe
 
 #### Hints
