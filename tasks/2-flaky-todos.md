@@ -19,6 +19,12 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently()`, apply the right operator to share the stream among multiple subscribers.
 
+### Hint
+
+- possible operators: `share`, `shareReplay`
+
+![share subscription](./assets/multicast.png)
+
 ## Fix settings dialogue
 
 - Open up `apps/client/src/app/todos/todo-settings.service.ts`
@@ -59,7 +65,7 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 ### Hint
 
-- possible operators:  `delay` ,`retryWhen`
+- possible operators: `delay` ,`retryWhen`
 
 ## Control display of new todos (Handle Back pressure)
 
