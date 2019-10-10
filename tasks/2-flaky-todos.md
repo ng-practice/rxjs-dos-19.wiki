@@ -49,7 +49,9 @@ _Share stream among multiple subscribers_
 
 ### Hint
 
-- possible operators: `timer`, `interval`, `exhaustMap`
+- possible operators: `timer`, `interval`, `exhaustMap`, `switchMap`, `concatMap`
+- set up an interval stream
+- switch from the interval to the stream loading todos
 
 ## Retry fetching todos
 
