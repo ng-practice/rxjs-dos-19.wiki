@@ -123,4 +123,5 @@ this.todos$ = merge(this.todosInitial$, this.todosMostRecent$)
 ### Steps to reproduce
 
 - Open settings dialogue
-- ...
+- Click in the interval input field
+- Press Enter
