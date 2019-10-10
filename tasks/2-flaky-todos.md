@@ -36,7 +36,7 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 ## Control display of new todos (Handle Back pressure)
 
-## Display `RELOAD` if updates are available
+## Allow to reload when updates are available
 
 ## Fix settings dialogue
 
