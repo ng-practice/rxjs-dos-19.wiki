@@ -31,11 +31,11 @@ helloWorld$.subscribe({
 });
 ```
 
-### Add a delay
+## Add a delay
 
 - Push a value in a 1 second interval
 
-#### Hints
+### Hints
 
 ```typescript
 // do something every second
