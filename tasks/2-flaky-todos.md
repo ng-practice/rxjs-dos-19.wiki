@@ -47,7 +47,7 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 ## Allow reloading when updates are available
 
-- Currently the button is displayed all the time
+- Currently the button is enabled all the time
 - The user can press it no matter if there are new todos loaded.
 - Make the button only show up if updates are available from the server.
 
