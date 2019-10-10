@@ -19,6 +19,21 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently()`, apply the right operator to share the stream among multiple subscribers.
 
+## Fix settings dialogue
+
+- Open up `apps/client/src/app/todos/todo-settings.service.ts`
+- Make sure that the settings stream yields the most recent state.
+- The settings dialouge should stop confusing the user.
+
+### Bug | Steps to reproduce
+
+- Open settings dialogue
+- Notice that _Enable polling_ is checked
+- Change the interval
+- Close the dialogue
+- Open the dialogue
+- Notice that _Enable polling_ is not checked any more.
+
 ## Fetch todos frequently
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
@@ -52,21 +67,6 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 - Make the button only show up if updates are available from the server.
 
 ### Hints
-
-## Fix settings dialogue
-
-- Open up `apps/client/src/app/todos/todo-settings.service.ts`
-- Make sure that the settings stream yields the most recent state.
-- The settings dialouge should stop confusing the user.
-
-### Bug | Steps to reproduce
-
-- Open settings dialogue
-- Notice that _Enable polling_ is checked
-- Change the interval
-- Close the dialogue
-- Open the dialogue
-- Notice that _Enable polling_ is not checked any more.
 
 ## Configure polling interval
 
