@@ -39,15 +39,27 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently()`, set up an interval that fetches todos every 5 seconds.
 
+### Hint
+
+- possible operators: `timer`, `interval`
+
 ## Retry fetching todos
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently()`, introduce a retry-mechanism that repeats loading todos if an error occurs.
 
+### Hint
+
+- possible operators: `retry`
+
 ## Retry fetching todos with delay
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently()`, introduce a retry-mechanism that waits two seconds before the todos get loaded again
+
+### Hint
+
+- possible operators:  `delay` ,`retryWhen`
 
 ## Control display of new todos (Handle Back pressure)
 
@@ -56,7 +68,9 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 - Open up `apps/client/src/app/todos/todos.component.ts`
 - In `ngOnInit`, configure a stream that emits the latest todos when ever the button `RELOAD` has been pressed.
 
-### Hints 
+### Hint
+
+- possible operators: `merge`, `withLatestFrom`
 
 !!! insert marble diagram
 
@@ -66,13 +80,19 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 - The user can press it no matter if there are new todos loaded.
 - Make the button only show up if updates are available from the server.
 
-### Hints
+### Hint
+
+- possible operators: `merge`, `mapTo`
 
 ## Configure polling interval
 
 - Open `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently`, consume the settings stream from `todo-settings.service.ts` and use the incoming value of `pollingInterval` loading todos
 - Open your app & change the interval in the settings dialogue. Notice, that changing the settings instantly has an effect in which interval new todos are loaded.
+
+### Hint
+
+- possible operators: `switchMap`
 
 ## Toggle polling
 
