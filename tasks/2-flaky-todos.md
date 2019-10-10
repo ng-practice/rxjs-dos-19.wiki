@@ -41,7 +41,7 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 ### Hint
 
-- possible operators: `timer`, `interval`
+- possible operators: `timer`, `interval`, `exhaustMap`
 
 ## Retry fetching todos
 
