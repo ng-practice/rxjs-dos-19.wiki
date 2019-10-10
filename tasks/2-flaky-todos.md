@@ -84,8 +84,6 @@ this.todosMostRecent$ = this.update$$.pipe(
 // show initially loaded todos & newest todos after button-click to user
 this.todos$ = merge(this.todosInitial$, this.todosMostRecent$)
 
-
-
 ```
 
 ## Allow reloading when updates are available
@@ -97,6 +95,14 @@ this.todos$ = merge(this.todosInitial$, this.todosMostRecent$)
 ### Hint
 
 - possible operators: `merge`, `mapTo`
+- When `update$$` emits, the button should be hidden
+- When `todoSource$` emits, the button should be displayed
+
+```ts
+this.show$ = // true if todoSource$ emits
+this.hide$ = // false if update$$ emits
+this.showReload$ = // merge show$ & hide$
+```
 
 ## Configure polling interval
 
