@@ -66,8 +66,27 @@ _Share stream among multiple subscribers_
 ### Hint
 
 - possible operators: `merge`, `withLatestFrom`
+- The stream `update$$` emits whenever the RETRY-Button is clicked.
+- You need to combine to streams of todos
+  - Initially loaded todos stream
+  - Button-Click-Stream that maps into the latest todos loaded from the API.
 
-!!! insert marble diagram
+```ts
+// Load todos initially
+this.todosInitial$ = this.todosSource$.pipe(first());
+
+// Retrieve most recent todos if button has been clicked
+this.todosMostRecent$ = this.update$$.pipe(
+  withLatestFrom(() => this.todosSource$)
+  map(([, todos]) => todos)
+)
+
+// show initially loaded todos & newest todos after button-click to user
+this.todos$ = merge(this.todosInitial$, this.todosMostRecent$)
+
+
+
+```
 
 ## Allow reloading when updates are available
 
