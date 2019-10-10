@@ -1,1 +1,42 @@
+> 💁‍♂️ Please make sure that you have started the Backend and the Client to check the impact of your changes.
+
+## Map API todos correctly
+
+- Open up `apps/client/src/app/todos/todo.service.ts`
+- In `query()`, use the map-Operator to convert the todo coming from the API
+
+### Hint
+
+- Use the helper methods of `Toolbelt` to convert the todos.
+
+```ts
+// todo.service.ts > TodoService > query
+map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) // yields Todo for client
+```
+
 ## Optimize requests
+
+- Open up `apps/client/src/app/todos/todo.service.ts`
+- In `loadFrequently()`, apply the right operator to share the stream among multiple subscribers.
+
+## Fetch todos frequently
+
+- Open up `apps/client/src/app/todos/todo.service.ts`
+- In `loadFrequently()`, set up an interval that fetches todos every 5 seconds.
+
+## Retry fetching todos
+
+- Open up `apps/client/src/app/todos/todo.service.ts`
+- In `loadFrequently()`, introduce a retry-mechanism that repeats loading todos if an error occurs.
+
+## Retry fetching todos with delay
+
+- Open up `apps/client/src/app/todos/todo.service.ts`
+- In `loadFrequently()`, introduce a retry-mechanism that waits two seconds before the todos get loaded again
+
+
+### Whenever loading of todos fails wait a second and retry to load the todos
+
+- bonus 5 times max.
+
+### Handle Back pressure
