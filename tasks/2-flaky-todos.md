@@ -36,9 +36,28 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 ## Control display of new todos (Handle Back pressure)
 
+- Currently, todos get updated automatically. The problem is that the user might not have finished reading and gets confused by an unexpected update.
+- That's why the user should be in charge to update the view by pressing a button
+- Open up `apps/client/src/app/todos/todos.component.ts`
+- In `ngOnInit`, configure a stream that emits the latest todos when ever the button `RELOAD` has been pressed.
+
+### Hints 
+
+!!! insert marble diagram
+
 ## Allow reloading when updates are available
 
+- Currently the button is displayed all the time
+- The user can press it no matter if there are new todos loaded.
+- Make the button only show up if updates are available from the server.
+
+### Hints
+
 ## Fix settings dialogue
+
+- Open up `apps/client/src/app/todos/todo-settings.service.ts`
+- Make sure that the settings stream yields the most recent state.
+- The settings dialouge should stop confusing the user.
 
 ### Bug | Steps to reproduce
 
@@ -47,9 +66,11 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 - Change the interval
 - Close the dialogue
 - Open the dialogue
-- Notice that _Enable polling_ is not checked anymore
+- Notice that _Enable polling_ is not checked any more.
 
 ## Configure polling interval
+
+
 
 ## Toggle polling
 
