@@ -40,6 +40,15 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 ## Fix settings dialogue
 
+### Bug | Steps to reproduce
+
+- Open settings dialogue
+- Notice that _Enable polling_ is checked
+- Change the interval
+- Close the dialogue
+- Open the dialogue
+- Notice that _Enable polling_ is not checked anymore
+
 ## Configure polling interval
 
 ## Toggle polling
