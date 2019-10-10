@@ -34,9 +34,13 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently()`, introduce a retry-mechanism that waits two seconds before the todos get loaded again
 
+## Control display of new todos (Handle Back pressure)
 
-### Whenever loading of todos fails wait a second and retry to load the todos
+## Display `RELOAD` if updates are available
 
-- bonus 5 times max.
+## Fix settings dialogue
 
-### Handle Back pressure
+## Configure polling interval
+
+## Toggle polling
+
