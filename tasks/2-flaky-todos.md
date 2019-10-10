@@ -70,7 +70,9 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 ## Configure polling interval
 
-
+- Open `apps/client/src/app/todos/todo.service.ts`
+- In `loadFrequently`, consume the settings stream from `todo-settings.service.ts` and use the incoming value of `pollingInterval` loading todos
+- Open your app & change the interval in the settings dialogue. Notice that changing the settings instantly has an effect in which interval new todos are loaded.
 
 ## Toggle polling
 
