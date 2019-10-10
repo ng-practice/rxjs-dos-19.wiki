@@ -1,6 +1,4 @@
-## Observables & subscriptions
-
-### Push numbers
+## Push numbers
 
 - Open `apps/playground/src/index.ts`
 - Create an `observable`
@@ -11,7 +9,7 @@
 - Try pushing a value after complete
 - Try throwing an error with the text `something went wrong`
 
-#### Hints
+### Hints
 
 ```typescript
 import { Observable } from 'rxjs';
@@ -44,12 +42,12 @@ helloWorld$.subscribe({
 setInterval(() => console.log('every second'), 1000);
 ```
 
-### Unsubscribe
+## Unsubscribe
 
 - Clear the interval when `unsubscribe` is called
 - Don't forget to wait some seconds before you unsubscribe
 
-#### Hints
+### Hints
 
 ```typescript
 // do something every second
@@ -64,13 +62,13 @@ setTimeout(() => {
 }, 5000);
 ```
 
-### Try `timer`
+## Try `timer`
 
 - Push a value every 2 seconds
 - Wait 5 seconds before pushing the first value
 - Check the output
 
-#### Hints
+### Hints
 
 ```typescript
 import { timer } from 'rxjs';
