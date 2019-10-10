@@ -27,21 +27,6 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 _Share stream among multiple subscribers_
 
-## Fix settings dialogue
-
-- Open up `apps/client/src/app/todos/todo-settings.service.ts`
-- Make sure that the settings stream yields the most recent state.
-- The settings dialouge should stop confusing the user.
-
-### Bug | Steps to reproduce
-
-- Open settings dialogue
-- Notice that _Enable polling_ is checked
-- Change the interval
-- Close the dialogue
-- Open the dialogue
-- Notice that _Enable polling_ is not checked any more.
-
 ## Fetch todos frequently
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
@@ -109,3 +94,14 @@ _Share stream among multiple subscribers_
 - Open `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently`, consume the settings stream from `todo-settings.service.ts` and use the incoming value of `pollingInterval` loading todos
 - Open your app & enable/disable polling. Notice, that loading the stops/starts right after applying the change.
+
+## Check settings changes
+
+- Open `apps/client/src/app/todos/todo.service.ts`
+- In `loadFrequently`, only restart the polling, when a value in the settings actually changed
+- Test it in the app
+
+### Steps to reproduce
+
+- Open settings dialogue
+- ...
