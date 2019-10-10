@@ -24,6 +24,7 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 - possible operators: `share`, `shareReplay`
 
 ![share subscription](./assets/multicast.png)
+
 _Share stream among multiple subscribers_
 
 ## Fix settings dialogue
