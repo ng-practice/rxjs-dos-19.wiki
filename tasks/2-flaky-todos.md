@@ -78,7 +78,7 @@ this.todosInitial$ = this.todosSource$.pipe(first());
 
 // Retrieve most recent todos if button has been clicked
 this.todosMostRecent$ = this.update$$.pipe(
-  withLatestFrom(this.todosSource$)
+  withLatestFrom(this.todosSource$),
   map(([, todos]) => todos)
 )
 
